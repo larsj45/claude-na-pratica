@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Uma demo do Claude na Prática para transformar uma ideia em um primeiro sprint de produto." />
+    <title>Uma ideia vira software | Claude na Prática</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div class="wordmark" aria-label="limiar">lim<span>ia</span>r</div>
+        <div class="edition">Claude na Prática · Demo 01</div>
+      </header>
+
+      <section class="hero">
+        <div class="eyebrow">Uma ideia vira software</div>
+        <h1>Comece pelo primeiro passo.</h1>
+        <p>Tire uma ideia da cabeça e transforme-a em uma primeira versão pequena, concreta e testável.</p>
+      </section>
+
+      <section class="workspace" aria-label="Laboratório de ideias">
+        <form class="panel" id="idea-form">
+          <div class="section-label">Entrada</div>
+          <h2>Descreva a ideia.</h2>
+          <div class="examples" aria-label="Exemplos para preencher">
+            <button class="example-chip" type="button" data-example="menu">Cardápio da família</button>
+            <button class="example-chip" type="button" data-example="workshop">Agenda de workshop</button>
+            <button class="example-chip" type="button" data-example="sales">Radar de oportunidades</button>
+          </div>
+
+          <label class="field">
+            <span>O que você gostaria de criar?</span>
+            <textarea id="idea" required rows="3"></textarea>
+          </label>
+          <label class="field">
+            <span>Para quem?</span>
+            <input id="audience" required />
+          </label>
+          <label class="field">
+            <span>O que precisa ficar mais simples?</span>
+            <textarea id="friction" required rows="2"></textarea>
+          </label>
+          <button class="primary-button" type="submit">Montar o primeiro sprint <span aria-hidden="true">→</span></button>
+        </form>
+
+        <section class="panel output-panel" aria-live="polite">
+          <div class="section-label">Saída</div>
+          <h2>Primeira versão.</h2>
+          <div class="empty-state" id="empty-state">
+            <div>
+              <div class="empty-number">01</div>
+              <p>Preencha os três campos e gere um escopo que cabe em um primeiro ciclo de trabalho.</p>
+            </div>
+          </div>
+
+          <article class="plan" id="plan" hidden>
+            <h3 class="plan-title" id="plan-title"></h3>
+            <p class="plan-meta">Sprint 01 · primeira versão testável</p>
+            <div class="plan-block"><h3>Problema</h3><p id="plan-problem"></p></div>
+            <div class="plan-block"><h3>Primeira versão</h3><p id="plan-version"></p></div>
+            <div class="plan-block"><h3>Três passos</h3><ol id="plan-steps"></ol></div>
+            <div class="plan-block"><h3>Fora agora</h3><p id="plan-out"></p></div>
+            <div class="plan-block"><h3>Sucesso</h3><p id="plan-success"></p></div>
+            <div class="copy-row">
+              <button class="copy-button" id="copy-button" type="button">Copiar plano</button>
+              <span class="copy-status" id="copy-status" hidden>Plano copiado ✓</span>
+            </div>
+          </article>
+        </section>
+      </section>
+
+      <footer class="footer">
+        <span>Claude na Prática · Nível III</span>
+        <span>Feito para ser modificado durante a aula.</span>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
